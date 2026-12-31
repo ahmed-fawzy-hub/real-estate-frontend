@@ -40,3 +40,8 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# PHP packages installed here by mistake (not part of the Angular app)
+/vendor
+composer.json
+composer.lock

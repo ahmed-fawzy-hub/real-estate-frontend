@@ -1,0 +1,13 @@
+<form (ngSubmit)="saveProperty()">
+    <input type="text" [(ngModel)]="property.title" placeholder="Title" name="title" required />
+    <textarea [(ngModel)]="property.description" placeholder="Description" name="description" required></textarea>
+    <input type="text" [(ngModel)]="property.location" placeholder="Location" name="location" required />
+    <input type="number" [(ngModel)]="property.price" placeholder="Price" name="price" required />
+    <input type="number" [(ngModel)]="property.size" placeholder="Size (sq ft)" name="size" required />
+    <input type="text" [(ngModel)]="property.amenities" placeholder="Amenities (comma-separated)" name="amenities" />
+  
+    <input type="file" (change)="onFileChange($event)" multiple name="images" />
+  
+    <button type="submit">Save Property</button>
+  </form>
+  
